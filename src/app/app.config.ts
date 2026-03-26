@@ -15,6 +15,7 @@ export const appConfig: ApplicationConfig = {
       new QueryClient({
         defaultOptions: {
           queries: {
+            staleTime: 1000 * 60 * 5, // 5 minutes // switch on  and off to see the feature !
             gcTime: 1000 * 60 * 60 * 24, // 24 hours
           },
         },
